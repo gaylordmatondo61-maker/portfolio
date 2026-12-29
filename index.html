@@ -60,6 +60,8 @@ details[open]{border-color:var(--accent)}
 .outil{font:inherit;font-size:.9rem;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:.3rem .9rem}
 .outil[aria-pressed=true]{background:var(--accent);color:var(--onaccent)}
 .filtres{display:flex;flex-wrap:wrap;gap:.5rem}
+[hidden]{display:none!important}
+.filtres{scroll-margin-top:7rem}
 @media print{#barre,#reseau,.outil{display:none}}
 </style>
 </head>
@@ -198,7 +200,7 @@ Array.from(sec.children).forEach(function(el){if(el.matches('.sub')){g={nom:el.t
 var f=document.createElement('div');f.className='filtres';
 ['Tous','Cisco','CNIL'].forEach(function(n,i){var x=document.createElement('button');x.type='button';x.className='outil';x.textContent=n;x.setAttribute('aria-pressed',i===0);
 x.onclick=function(){f.querySelectorAll('button').forEach(function(o){o.setAttribute('aria-pressed',o===x)});
-groupes.forEach(function(gr){gr.els.forEach(function(el){el.hidden=n!=='Tous'&&gr.nom.indexOf(n)<0})})};f.appendChild(x)});
+groupes.forEach(function(gr){gr.els.forEach(function(el){el.hidden=n!=='Tous'&&gr.nom.indexOf(n)<0})});f.scrollIntoView()};f.appendChild(x)});
 sec.querySelector('h2').after(f);
 
 var hero=document.getElementById('accueil'),c=document.createElement('canvas');c.id='reseau';c.setAttribute('aria-hidden','true');hero.prepend(c);

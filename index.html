@@ -31,21 +31,24 @@ table{width:100%;min-width:42rem;border-collapse:collapse;background:var(--card)
 caption{text-align:left;font-weight:700;font-size:1.1rem;padding:.5rem 0}
 th,td{border:1px solid var(--line);padding:.55rem;vertical-align:top;text-align:left}td.c{text-align:center;font-size:1.2rem}
 footer{border-top:1px solid var(--line);margin-top:3rem;padding:1rem 0;color:var(--soft);font-size:.9rem}
-
+ 
 html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .top{position:sticky;top:0;z-index:1}nav ul{flex-wrap:wrap}section{scroll-margin-top:7rem;border-top:1px solid var(--line);padding-top:1rem}
 .hero{border:0;display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:1.5rem}.hero>div:first-child{flex:1 1 20rem}@media (max-width:40rem){.top{position:static}}
 .photo{width:11rem;height:11rem;border-radius:50%;object-fit:cover;border:4px solid var(--accent);display:grid;place-items:center;text-align:center;background:var(--card)}
 details{margin:1rem 0;scroll-margin-top:7rem}summary{cursor:pointer;font-weight:700;padding:.8rem 0}
 summary:focus-visible{outline:3px solid var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}.sub{font-weight:700;font-size:1.15rem;margin-bottom:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="top"><div class="wrap"><a class="brand" href="#accueil">Portfolio <span>SISR</span></a><nav aria-label="Menu principal"><ul><li><a href="#accueil">Accueil</a></li><li><a href="#entreprise">Entreprise</a></li><li><a href="#e5">Épreuve E5</a></li><li><a href="#veille">Veille technologique</a></li><li><a href="#e6">Épreuve E6</a></li></ul></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="#accueil">Portfolio <span>SISR</span></a><nav aria-label="Menu principal"><ul><li><a href="#accueil">Accueil</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#entreprise">Entreprise</a></li><li><a href="#e5">Épreuve E5</a></li><li><a href="#veille">Veille technologique</a></li><li><a href="#e6">Épreuve E6</a></li></ul></nav></div></header>
 <main id="contenu" class="wrap">
 <div id="accueil" class="hero"><div>
-<h1><mark class="todo">Gaylord MATONDO</mark></h1>en initial</mark></p>
+<h1>Gaylord MATONDO</h1>
+<p class="lead">Étudiant en BTS SIO option SISR, en formation initiale</p>
 <p><a class="btn" href="#profil">Mon profil</a> <a class="btn alt" href="#certifications">Mes certifications</a></p>
 </div>
 <!-- PHOTO : remplacer la ligne suivante par <img class="photo" src="documents/photo.jpg" alt="Photo de Prénom NOM"> -->
@@ -53,27 +56,64 @@ summary:focus-visible{outline:3px solid var(--accent)}
 </div>
 <section id="profil"><h2>Profil</h2>
 <p><mark class="todo">[2 ou 3 phrases : ce qui t'attire dans les systèmes et réseaux, ton objectif après le BTS]</mark></p>
-
+ 
 <h3>Formation et diplômes</h3>
 <p>Le BTS Services informatiques aux organisations, option SISR, forme à installer, administrer et sécuriser les systèmes et les réseaux.</p>
 <dl>
 <dt>Établissement</dt><dd><mark class="todo">[nom et ville]</mark></dd>
 <dt>Promotion</dt><dd><mark class="todo">[années]</mark></dd>
 </dl>
-
+ 
 <h3>Expériences professionnelles</h3>
 <ul>
 <li><mark class="todo">[année · diplôme précédent]</mark></li>
 <li><mark class="todo">[année · stage, alternance ou emploi : poste et missions]</mark></li>
 </ul>
-
+ 
 <h3>CV</h3>
 <!-- CV : remplacer par <p><a class="btn" href="documents/cv.pdf">Voir mon CV (PDF)</a> <a class="btn alt" href="documents/cv.pdf" download>Télécharger</a></p> -->
 <p><mark class="todo">[ajoute documents/cv.pdf, sans adresse postale ni date de naissance]</mark></p>
 <h3>Contact</h3>
 <p>E-mail professionnel : <mark class="todo">[adresse]</mark><br>LinkedIn : <mark class="todo">[lien, facultatif]</mark></p>
 </section>
-<section id="certifications"><h2>Certifications</h2><p>Aucune certification affichée pour le moment.</p></section>
+<section id="certifications"><h2>Certifications et attestations</h2>
+<p class="sub">Cisco Networking Academy</p>
+<p>Certificats de réussite de deux cours en ligne de Cisco.</p>
+<div class="grid"><article class="card"><h3>Notions de base sur les réseaux</h3>
+<p class="kicker">Cisco Networking Academy · 29 octobre 2026</p>
+<p>Cours d’introduction au fonctionnement des réseaux : comment les équipements communiquent et comment construire et dépanner un petit réseau.</p>
+<p><strong>Notions :</strong> modèles et protocoles, adressage IP, Ethernet, Wi-Fi, services réseau, dépannage.</p>
+<p><a href="documents/cisco-reseaux.pdf">Voir le certificat (PDF)<span class="sr"> : Notions de base sur les réseaux</span></a></p></article>
+<article class="card"><h3>Introduction à la cybersécurité</h3>
+<p class="kicker">Cisco Networking Academy · 30 octobre 2026</p>
+<p>Cours d’introduction aux risques numériques et aux moyens de s’en protéger, pour les particuliers comme pour les organisations.</p>
+<p><strong>Notions :</strong> types de logiciels malveillants et d’attaques, protection des données et de la vie privée, défense de l’entreprise, métiers de la cybersécurité.</p>
+<p><a href="documents/cisco-cybersecurite.pdf">Voir le certificat (PDF)<span class="sr"> : Introduction à la cybersécurité</span></a></p></article>
+</div>
+<p class="sub">CNIL · RGPD</p>
+<p>Attestations de suivi de L’Atelier RGPD, la formation en ligne de la CNIL. Un technicien manipule des données personnelles (comptes, journaux, sauvegardes) et doit connaître ces règles.</p>
+<div class="grid"><article class="card"><h3>Module 1 : le RGPD et ses notions clés</h3>
+<p class="kicker">CNIL, L’Atelier RGPD · 18 novembre 2026</p>
+<p>Les bases du règlement européen sur la protection des données et son vocabulaire. Score à l’évaluation : 93 %.</p>
+<p><strong>Notions :</strong> donnée personnelle, traitement, champ d’application du RGPD.</p>
+<p><a href="documents/cnil-module-1.pdf">Voir le certificat (PDF)<span class="sr"> : Module 1 : le RGPD et ses notions clés</span></a></p></article>
+<article class="card"><h3>Module 2 : les principes de la protection des données</h3>
+<p class="kicker">CNIL, L’Atelier RGPD · 27 novembre 2026</p>
+<p>Les règles à respecter pour collecter et utiliser des données personnelles. Score à l’évaluation : 84 %.</p>
+<p><strong>Notions :</strong> finalité, minimisation, durée de conservation, sécurité, transparence.</p>
+<p><a href="documents/cnil-module-2.pdf">Voir le certificat (PDF)<span class="sr"> : Module 2 : les principes de la protection des données</span></a></p></article>
+<article class="card"><h3>Module 3 : les responsabilités des acteurs</h3>
+<p class="kicker">CNIL, L’Atelier RGPD · 28 novembre 2026</p>
+<p>Le rôle et les obligations de ceux qui traitent des données. Score à l’évaluation : 91 %.</p>
+<p><strong>Notions :</strong> responsable de traitement, sous-traitant, droits des personnes.</p>
+<p><a href="documents/cnil-module-3.pdf">Voir le certificat (PDF)<span class="sr"> : Module 3 : les responsabilités des acteurs</span></a></p></article>
+<article class="card"><h3>Module 4 : le DPO et les outils de la conformité</h3>
+<p class="kicker">CNIL, L’Atelier RGPD · 28 novembre 2026</p>
+<p>Les moyens d’organiser et de prouver la conformité d’un organisme. Score à l’évaluation : 80 %.</p>
+<p><strong>Notions :</strong> délégué à la protection des données, registre, analyse d’impact, violations de données.</p>
+<p><a href="documents/cnil-module-4.pdf">Voir le certificat (PDF)<span class="sr"> : Module 4 : le DPO et les outils de la conformité</span></a></p></article>
+</div>
+</section>
 <section id="entreprise"><h2>Entreprise</h2>
 <h3>Présentation</h3><p><mark class="todo">[nom, activité, taille ; lien vers son site. Sans alternance, parle de ton stage ou retire cette section et son lien dans le menu]</mark></p>
 <h3>Mon poste et mes missions</h3><p><mark class="todo">[service, rôle, tâches, sans information confidentielle]</mark></p></section>
@@ -83,8 +123,8 @@ summary:focus-visible{outline:3px solid var(--accent)}
 <p class="status">En préparation</p><div><h3>Contexte</h3><p><mark class="todo">[organisation réelle ou fictive, système d’information, acteurs]</mark></p></div><div><h3>Besoin exprimé</h3><p><mark class="todo">[problème à résoudre ou service attendu, contraintes]</mark></p></div><div><h3>Solution retenue et justification</h3><p><mark class="todo">[pourquoi celle-ci plutôt qu’une autre]</mark></p></div><div><h3>Mise en œuvre</h3><p><mark class="todo">[étapes, configurations, captures commentées]</mark></p></div><div><h3>Tests et résultats</h3><p><mark class="todo">[test, résultat attendu, résultat obtenu]</mark></p></div><div><h3>Documentation pour l’utilisateur ou le technicien</h3><p><mark class="todo">[procédure, fiche ou notice]</mark></p></div><div><h3>Compétences mobilisées</h3><p><mark class="todo">[ne garde que celles que tu peux démontrer]</mark></p><ul><li>Gérer le patrimoine informatique</li><li>Répondre aux incidents et aux demandes</li><li>Développer la présence en ligne</li><li>Travailler en mode projet</li><li>Mettre à disposition un service</li><li>Organiser son développement professionnel</li></ul></div><div><h3>Documents</h3><p><mark class="todo">[ajoute tes PDF dans le dossier documents/ puis un lien ici : procédure, captures, schéma, compte rendu de tests]</mark></p></div>
 </details></section>
 <section id="veille"><h2>Veille technologique</h2>
-
-
+ 
+ 
 <p class="lead">Sécurisation des accès distants par VPN et authentification multifacteur (MFA).</p>
 <div><h3>Pourquoi ce sujet</h3>
 <p>L’accès à distance est courant dans les organisations et constitue une cible pour les attaquants. Un technicien SISR doit savoir le mettre en place, le protéger et suivre les failles qui le concernent.</p>
@@ -98,7 +138,7 @@ summary:focus-visible{outline:3px solid var(--accent)}
 <article class="card"><h4><mark class="todo">[Titre de l’article ou de l’alerte]</mark></h4>
 <dl><dt>Date</dt><dd><mark class="todo">[date de publication]</mark></dd><dt>Source</dt><dd><mark class="todo">[nom et lien]</mark></dd><dt>Résumé</dt><dd><mark class="todo">[quelques lignes avec tes mots]</mark></dd><dt>Intérêt pour un technicien</dt><dd><mark class="todo">[ce que ça change concrètement]</mark></dd></dl></article></div>
 <div><h3>Ce que la veille m’a appris</h3><p><mark class="todo">[bilan après les premières synthèses]</mark></p></div>
-
+ 
 </section>
 <section id="e6"><h2>Épreuve E6</h2><p>Administration des systèmes et des réseaux.</p><div class="scroll" tabindex="0" role="region" aria-label="Épreuve E6 · compétences du bloc 2"><table><caption>Épreuve E6 · compétences du bloc 2</caption><thead><tr><th scope="col">Réalisation</th><th scope="col">Concevoir une solution d’infrastructure réseau</th><th scope="col">Installer, tester et déployer</th><th scope="col">Exploiter, dépanner et superviser</th></tr></thead><tbody><tr><th scope="row"><a href="#e6-1">E6 · Accès distant sécurisé par VPN et MFA</a><br><small>En préparation</small></th><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td></tr></tbody></table></div><details class="card" id="e6-1"><summary>E6 · Accès distant sécurisé par VPN et MFA</summary>
 <p class="status">En préparation</p><div><h3>Contexte et besoin</h3><p><mark class="todo">[organisation et besoin d’accès à distance]</mark></p></div><div><h3>Schéma réseau et plan d’adressage</h3><p><mark class="todo">[image du schéma ; VLAN, IP privées, passerelles, noms]</mark></p></div><div><h3>Ressources utilisées</h3><p><mark class="todo">[matériels, logiciels, OS et versions]</mark></p></div><div><h3>Étapes du projet</h3><p><mark class="todo">[analyse du réseau, serveur VPN, comptes VPN, MFA, filtrage et RDP, surveillance des logs, tests et documentation : indique l’avancement de chacune]</mark></p></div><div><h3>Configurations commentées</h3><p><mark class="todo">[fichiers, commandes, captures sans mot de passe ni clé]</mark></p></div><div><h3>Tests et résultats</h3><p><mark class="todo">[connexion VPN, refus sans MFA, règles de filtrage, journaux]</mark></p></div><div><h3>Évolutions possibles</h3><p><mark class="todo">[ajout d’un utilisateur, d’une règle, d’un VLAN]</mark></p></div><div><h3>Compétences mobilisées</h3><p><mark class="todo">[ne garde que celles que tu peux démontrer]</mark></p><ul><li>Concevoir une solution d’infrastructure réseau</li><li>Installer, tester et déployer</li><li>Exploiter, dépanner et superviser</li></ul></div><div><h3>Documents</h3><p><mark class="todo">[ajoute tes PDF dans le dossier documents/ puis un lien ici : procédure, captures, schéma, compte rendu de tests]</mark></p></div>

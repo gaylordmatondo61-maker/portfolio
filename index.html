@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio BTS SIO SISR</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#18212f;--soft:#4a5568;--line:#d8dee8;--accent:#0b5cad;--onaccent:#fff;--mark:#fff1b8}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141c;--card:#171e29;--ink:#e8edf5;--soft:#b3bdcc;--line:#2c3646;--accent:#7cb8ff;--onaccent:#0f141c;--mark:#5c4a0a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent)}a:focus-visible,.scroll:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem;z-index:2}
+.top{background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font-weight:700;text-decoration:none;color:var(--ink)}.brand span{color:var(--accent)}
+nav ul{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--soft);padding:.35rem 0}nav a[aria-current]{color:var(--accent);border-bottom:3px solid var(--accent)}
+h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.2}h2{font-size:1.3rem;margin-bottom:.4rem}
+section{margin:2rem 0}.hero{border-left:5px solid var(--accent);padding-left:1.25rem}
+.kicker{color:var(--soft);margin-bottom:0}.hero h1{margin:.2rem 0}.lead{font-size:1.2rem;color:var(--soft)}
+.btn{display:inline-block;background:var(--accent);color:var(--onaccent);padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;margin:0 .5rem .5rem 0;border:2px solid var(--accent)}
+.btn.alt{background:transparent;color:var(--accent)}
+dt{font-weight:700}dd{margin:0 0 .6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:0 1.25rem}
+.todo{background:var(--mark);color:var(--ink);border-radius:3px;padding:0 .25rem}
+.status{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:.1rem .8rem;color:var(--soft)}
+.scroll{overflow-x:auto;margin:1.5rem 0}
+table{width:100%;min-width:42rem;border-collapse:collapse;background:var(--card);font-size:.9rem}
+caption{text-align:left;font-weight:700;font-size:1.1rem;padding:.5rem 0}
+th,td{border:1px solid var(--line);padding:.55rem;vertical-align:top;text-align:left}td.c{text-align:center;font-size:1.2rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:1rem 0;color:var(--soft);font-size:.9rem}
+
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:1}nav ul{flex-wrap:wrap}section{scroll-margin-top:7rem;border-top:1px solid var(--line);padding-top:1rem}
+.hero{border:0;display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:1.5rem}.hero>div:first-child{flex:1 1 20rem}@media (max-width:40rem){.top{position:static}}
+.photo{width:11rem;height:11rem;border-radius:50%;object-fit:cover;border:4px solid var(--accent);display:grid;place-items:center;text-align:center;background:var(--card)}
+details{margin:1rem 0;scroll-margin-top:7rem}summary{cursor:pointer;font-weight:700;padding:.8rem 0}
+summary:focus-visible{outline:3px solid var(--accent)}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top"><div class="wrap"><a class="brand" href="#accueil">Portfolio <span>SISR</span></a><nav aria-label="Menu principal"><ul><li><a href="#accueil">Accueil</a></li><li><a href="#entreprise">Entreprise</a></li><li><a href="#e5">Épreuve E5</a></li><li><a href="#veille">Veille technologique</a></li><li><a href="#e6">Épreuve E6</a></li></ul></nav></div></header>
+<main id="contenu" class="wrap">
+<div id="accueil" class="hero"><div>
+<h1><mark class="todo">[Prénom NOM]</mark></h1>
+<p class="lead">Étudiant en BTS SIO option SISR<br><mark class="todo">[alternance ou stage : poste chez Entreprise]</mark></p>
+<p><a class="btn" href="#profil">Mon profil</a> <a class="btn alt" href="#certifications">Mes certifications</a></p>
+</div>
+<!-- PHOTO : remplacer la ligne suivante par <img class="photo" src="documents/photo.jpg" alt="Photo de Prénom NOM"> -->
+<div class="photo"><mark class="todo">[photo]</mark></div>
+</div>
+<section id="profil"><h2>Profil</h2>
+<p><mark class="todo">[2 ou 3 phrases : ce qui t'attire dans les systèmes et réseaux, ton objectif après le BTS]</mark></p>
+
+<h3>Formation et diplômes</h3>
+<p>Le BTS Services informatiques aux organisations, option SISR, forme à installer, administrer et sécuriser les systèmes et les réseaux.</p>
+<dl>
+<dt>Établissement</dt><dd><mark class="todo">[nom et ville]</mark></dd>
+<dt>Promotion</dt><dd><mark class="todo">[années]</mark></dd>
+</dl>
+
+<h3>Expériences professionnelles</h3>
+<ul>
+<li><mark class="todo">[année · diplôme précédent]</mark></li>
+<li><mark class="todo">[année · stage, alternance ou emploi : poste et missions]</mark></li>
+</ul>
+
+<h3>CV</h3>
+<!-- CV : remplacer par <p><a class="btn" href="documents/cv.pdf">Voir mon CV (PDF)</a> <a class="btn alt" href="documents/cv.pdf" download>Télécharger</a></p> -->
+<p><mark class="todo">[ajoute documents/cv.pdf, sans adresse postale ni date de naissance]</mark></p>
+<h3>Contact</h3>
+<p>E-mail professionnel : <mark class="todo">[adresse]</mark><br>LinkedIn : <mark class="todo">[lien, facultatif]</mark></p>
+</section>
+<section id="certifications"><h2>Certifications</h2><p>Aucune certification affichée pour le moment.</p></section>
+<section id="entreprise"><h2>Entreprise</h2>
+<h3>Présentation</h3><p><mark class="todo">[nom, activité, taille ; lien vers son site. Sans alternance, parle de ton stage ou retire cette section et son lien dans le menu]</mark></p>
+<h3>Mon poste et mes missions</h3><p><mark class="todo">[service, rôle, tâches, sans information confidentielle]</mark></p></section>
+<section id="e5"><h2>Épreuve E5</h2><p>Support et mise à disposition de services informatiques.</p><div class="scroll" tabindex="0" role="region" aria-label="Épreuve E5 · compétences du bloc 1"><table><caption>Épreuve E5 · compétences du bloc 1</caption><thead><tr><th scope="col">Réalisation</th><th scope="col">Gérer le patrimoine informatique</th><th scope="col">Répondre aux incidents et aux demandes</th><th scope="col">Développer la présence en ligne</th><th scope="col">Travailler en mode projet</th><th scope="col">Mettre à disposition un service</th><th scope="col">Organiser son développement professionnel</th></tr></thead><tbody><tr><th scope="row"><a href="#e5-1">E5 n° 1 · Préparation et déploiement d’un poste</a><br><small>En préparation</small></th><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td></tr><tr><th scope="row"><a href="#e5-2">E5 n° 2 · Gestion des tickets avec GLPI</a><br><small>En préparation</small></th><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td></tr></tbody></table></div><details class="card" id="e5-1"><summary>E5 n° 1 · Préparation et déploiement d’un poste</summary>
+<p class="status">En préparation</p><div><h3>Contexte</h3><p><mark class="todo">[organisation réelle ou fictive, système d’information, acteurs]</mark></p></div><div><h3>Besoin exprimé</h3><p><mark class="todo">[problème à résoudre ou service attendu, contraintes]</mark></p></div><div><h3>Solution retenue et justification</h3><p><mark class="todo">[pourquoi celle-ci plutôt qu’une autre]</mark></p></div><div><h3>Mise en œuvre</h3><p><mark class="todo">[étapes, configurations, captures commentées]</mark></p></div><div><h3>Tests et résultats</h3><p><mark class="todo">[test, résultat attendu, résultat obtenu]</mark></p></div><div><h3>Documentation pour l’utilisateur ou le technicien</h3><p><mark class="todo">[procédure, fiche ou notice]</mark></p></div><div><h3>Compétences mobilisées</h3><p><mark class="todo">[ne garde que celles que tu peux démontrer]</mark></p><ul><li>Gérer le patrimoine informatique</li><li>Répondre aux incidents et aux demandes</li><li>Développer la présence en ligne</li><li>Travailler en mode projet</li><li>Mettre à disposition un service</li><li>Organiser son développement professionnel</li></ul></div><div><h3>Documents</h3><p><mark class="todo">[ajoute tes PDF dans le dossier documents/ puis un lien ici : procédure, captures, schéma, compte rendu de tests]</mark></p></div>
+</details><details class="card" id="e5-2"><summary>E5 n° 2 · Gestion des tickets avec GLPI</summary>
+<p class="status">En préparation</p><div><h3>Contexte</h3><p><mark class="todo">[organisation réelle ou fictive, système d’information, acteurs]</mark></p></div><div><h3>Besoin exprimé</h3><p><mark class="todo">[problème à résoudre ou service attendu, contraintes]</mark></p></div><div><h3>Solution retenue et justification</h3><p><mark class="todo">[pourquoi celle-ci plutôt qu’une autre]</mark></p></div><div><h3>Mise en œuvre</h3><p><mark class="todo">[étapes, configurations, captures commentées]</mark></p></div><div><h3>Tests et résultats</h3><p><mark class="todo">[test, résultat attendu, résultat obtenu]</mark></p></div><div><h3>Documentation pour l’utilisateur ou le technicien</h3><p><mark class="todo">[procédure, fiche ou notice]</mark></p></div><div><h3>Compétences mobilisées</h3><p><mark class="todo">[ne garde que celles que tu peux démontrer]</mark></p><ul><li>Gérer le patrimoine informatique</li><li>Répondre aux incidents et aux demandes</li><li>Développer la présence en ligne</li><li>Travailler en mode projet</li><li>Mettre à disposition un service</li><li>Organiser son développement professionnel</li></ul></div><div><h3>Documents</h3><p><mark class="todo">[ajoute tes PDF dans le dossier documents/ puis un lien ici : procédure, captures, schéma, compte rendu de tests]</mark></p></div>
+</details></section>
+<section id="veille"><h2>Veille technologique</h2>
+
+
+<p class="lead">Sécurisation des accès distants par VPN et authentification multifacteur (MFA).</p>
+<div><h3>Pourquoi ce sujet</h3>
+<p>L’accès à distance est courant dans les organisations et constitue une cible pour les attaquants. Un technicien SISR doit savoir le mettre en place, le protéger et suivre les failles qui le concernent.</p>
+<p>Axes suivis : technologies VPN (IPsec, WireGuard), MFA et protection du protocole RDP. En complément, je surveille les vulnérabilités et les cybermenaces.</p></div>
+<div><h3>Méthode</h3>
+<dl><dt>Collecte</dt><dd>Feedly (flux RSS) et Google Alertes</dd>
+<dt>Fréquence</dt><dd><mark class="todo">[à confirmer, par exemple 20 minutes deux fois par semaine]</mark></dd>
+<dt>Tri et archivage</dt><dd><mark class="todo">[par exemple : classement par thème et par date dans des tableaux Feedly]</mark></dd></dl></div>
+<div><h3>Sources</h3><ul><li><a href="https://www.cert.ssi.gouv.fr/">CERT-FR</a> : Alertes et avis de sécurité</li><li><a href="https://cyber.gouv.fr/">ANSSI</a> : Guides et recommandations</li><li><a href="https://nvd.nist.gov/">NVD</a> : Base des vulnérabilités (CVE)</li><li><a href="https://www.cisa.gov/">CISA</a> : Alertes et failles exploitées</li><li><a href="https://www.netgate.com/blog">Netgate (pfSense)</a> : Actualités de l’éditeur</li><li><a href="https://www.wireguard.com/">WireGuard</a> : Documentation officielle</li></ul></div>
+<div><h3>Synthèses</h3>
+<article class="card"><h4><mark class="todo">[Titre de l’article ou de l’alerte]</mark></h4>
+<dl><dt>Date</dt><dd><mark class="todo">[date de publication]</mark></dd><dt>Source</dt><dd><mark class="todo">[nom et lien]</mark></dd><dt>Résumé</dt><dd><mark class="todo">[quelques lignes avec tes mots]</mark></dd><dt>Intérêt pour un technicien</dt><dd><mark class="todo">[ce que ça change concrètement]</mark></dd></dl></article></div>
+<div><h3>Ce que la veille m’a appris</h3><p><mark class="todo">[bilan après les premières synthèses]</mark></p></div>
+
+</section>
+<section id="e6"><h2>Épreuve E6</h2><p>Administration des systèmes et des réseaux.</p><div class="scroll" tabindex="0" role="region" aria-label="Épreuve E6 · compétences du bloc 2"><table><caption>Épreuve E6 · compétences du bloc 2</caption><thead><tr><th scope="col">Réalisation</th><th scope="col">Concevoir une solution d’infrastructure réseau</th><th scope="col">Installer, tester et déployer</th><th scope="col">Exploiter, dépanner et superviser</th></tr></thead><tbody><tr><th scope="row"><a href="#e6-1">E6 · Accès distant sécurisé par VPN et MFA</a><br><small>En préparation</small></th><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td><td class="c"><span aria-label="non cochée">☐</span></td></tr></tbody></table></div><details class="card" id="e6-1"><summary>E6 · Accès distant sécurisé par VPN et MFA</summary>
+<p class="status">En préparation</p><div><h3>Contexte et besoin</h3><p><mark class="todo">[organisation et besoin d’accès à distance]</mark></p></div><div><h3>Schéma réseau et plan d’adressage</h3><p><mark class="todo">[image du schéma ; VLAN, IP privées, passerelles, noms]</mark></p></div><div><h3>Ressources utilisées</h3><p><mark class="todo">[matériels, logiciels, OS et versions]</mark></p></div><div><h3>Étapes du projet</h3><p><mark class="todo">[analyse du réseau, serveur VPN, comptes VPN, MFA, filtrage et RDP, surveillance des logs, tests et documentation : indique l’avancement de chacune]</mark></p></div><div><h3>Configurations commentées</h3><p><mark class="todo">[fichiers, commandes, captures sans mot de passe ni clé]</mark></p></div><div><h3>Tests et résultats</h3><p><mark class="todo">[connexion VPN, refus sans MFA, règles de filtrage, journaux]</mark></p></div><div><h3>Évolutions possibles</h3><p><mark class="todo">[ajout d’un utilisateur, d’une règle, d’un VLAN]</mark></p></div><div><h3>Compétences mobilisées</h3><p><mark class="todo">[ne garde que celles que tu peux démontrer]</mark></p><ul><li>Concevoir une solution d’infrastructure réseau</li><li>Installer, tester et déployer</li><li>Exploiter, dépanner et superviser</li></ul></div><div><h3>Documents</h3><p><mark class="todo">[ajoute tes PDF dans le dossier documents/ puis un lien ici : procédure, captures, schéma, compte rendu de tests]</mark></p></div>
+</details></section>
+</main>
+<footer><div class="wrap">BTS SIO option SISR · Portfolio d'examen blanc · <a href="#accueil">Haut de page</a></div></footer>
+<script>
+function ouvrir(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e&&e.tagName==='DETAILS'){e.open=true;e.scrollIntoView()}}
+addEventListener('hashchange',ouvrir);ouvrir();
+</script>
+</body>
+</html>
